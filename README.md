@@ -1,0 +1,2 @@
+# Heart-Disease-Prediction-using-Logistic-Regression-Machine-Learning
+his project implements a Machine Learning classification model using Logistic Regression to predict the presence or absence of heart disease based on patient health-related data.  The project uses Python, Pandas, NumPy, and Scikit-learn to perform data loading, preprocessing, feature selection, train-test splitting, model training, and evaluation.
